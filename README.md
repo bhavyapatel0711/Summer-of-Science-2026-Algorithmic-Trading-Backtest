@@ -24,5 +24,6 @@ The script downloads market data and writes tables and figures relative to the c
 
 Signals are shifted one trading day before returns are applied. Active strategies pay a 0.1% cost when the position changes. The sample is limited to four Indian instruments and one historical window; it is not an out-of-sample or live validation. The reported Sharpe column is CAGR divided by annualized volatility with a zero risk-free rate.
 
-The original course reports contain personal identifiers and are intentionally excluded from this public version.
+The [midterm report](reports/Midterm_Report.pdf) and [endterm report](reports/Endterm_Report.pdf) are public copies with the student roll number redacted.
+
 
